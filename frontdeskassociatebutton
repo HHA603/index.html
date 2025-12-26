@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background: black;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+    a {
+      background: #4CAF50;
+      color: white;
+      padding: 30px 50px;
+      font-size: 32px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <a href="https://meet.google.com/YOUR-MEET-CODE">
+    Tap to Speak With the Receptionist
+  </a>
+</body>
+</html>
